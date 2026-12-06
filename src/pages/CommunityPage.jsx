@@ -4,6 +4,7 @@ import BrandBadge from '../components/BrandBadge';
 import SectionHeading from '../components/SectionHeading';
 import Breadcrumb from '../components/Breadcrumb';
 import BackToPortfolio from '../components/BackToPortfolio';
+import OrganizedEvents from '../components/OrganizedEvents';
 
 const communityGroups = [
   { name: "The AI, ML & Agentic Community - Bangladesh", members: "21.4K", url: "https://www.facebook.com/groups/mlaidlnlpbd", platform: "facebook" },
@@ -117,6 +118,8 @@ export default function CommunityPage() {
             })}
           </div>
         </section>
+
+        <OrganizedEvents />
 
         {/* Community Groups */}
         <section className="mb-12 motion-safe:animate-fade-in-up" style={{ animationDelay: '200ms' }}>
