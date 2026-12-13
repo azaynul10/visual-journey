@@ -9,6 +9,7 @@ const navLinks = [
   { to: '/projects/kube-autofix-autonomous-kubernetes-sre-agent', label: 'Projects' },
   { to: '/community/bangladesh-ai-cloud-native-developer-community', label: 'Community' },
   { to: '/speaking/ai-cloud-native-workshops', label: 'Speaking' },
+  { to: '/resources', label: 'Resources' },
 ];
 
 export default function Layout({ children }) {
@@ -110,7 +111,7 @@ export default function Layout({ children }) {
       {/* Footer */}
       <footer className="relative z-10 border-t border-white/5 bg-[#050510]/80 backdrop-blur-xl">
         <div className="max-w-7xl mx-auto px-6 py-12">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* Branding */}
             <div>
               <h3 className="font-bold text-white mb-2">Zaynul Abedin Miah</h3>
@@ -130,41 +131,18 @@ export default function Layout({ children }) {
               </div>
             </div>
 
-            {/* Partner Resources */}
-            <div className="bg-white/[0.02] border border-white/[0.06] rounded-xl p-5">
-              <h4 className="text-xs font-mono uppercase tracking-widest text-gray-400 mb-4">Partner Resources</h4>
-
-              {/* ElevenLabs Dubbing v2 */}
-              <a
-                href="https://try.elevenlabs.io/zayn-dubbing-v2?sid1=dubbingv2&sid2=portfolio&sid3=footer&sharedid=dubbingv2_footer"
-                target="_blank"
-                rel="sponsored noopener noreferrer"
-                className="flex items-center gap-2 text-xs font-medium text-cyan-400 hover:text-white transition-colors min-h-[36px] focus:outline-none focus:ring-2 focus:ring-cyan-400/30 rounded"
-                aria-label="Check ElevenLabs Dubbing v2 access"
+            {/* Resources */}
+            <div>
+              <h4 className="text-xs font-mono uppercase tracking-widest text-gray-400 mb-3">More</h4>
+              <Link
+                to="/resources"
+                className="inline-flex items-center gap-2 text-xs text-gray-400 hover:text-white transition-colors min-h-[36px]"
               >
-                <Icon name="video" className="text-[10px] shrink-0" />
-                Check Dubbing v2 Access <Icon name="arrow-right" className="text-[10px]" />
-              </a>
-
-              <div className="h-px bg-white/5 my-2" />
-
-              {/* Linux Foundation Certifications */}
-              <a
-                href="https://tidd.ly/4sCNu9U"
-                target="_blank"
-                rel="sponsored noopener noreferrer"
-                className="flex items-center gap-2 text-xs font-medium text-gray-400 hover:text-white transition-colors min-h-[36px] focus:outline-none focus:ring-2 focus:ring-white/20 rounded"
-                aria-label="Browse Linux Foundation certifications with discount code ZAYNUL"
-              >
-                <Icon name="certificate" className="text-[10px] shrink-0" />
-                Browse Cloud-Native Certifications <Icon name="arrow-right" className="text-[10px]" />
-              </a>
-              <p className="text-[10px] text-gray-600 mt-1 pl-4">
-                Code <strong className="text-gray-500">ZAYNUL</strong> for 30% off, if still valid.
-              </p>
-
-              <p className="text-[10px] text-gray-600 italic mt-3">
-                Affiliate links. I may earn a commission if you sign up.
+                <Icon name="arrow-right" className="text-[10px] shrink-0" />
+                Tools &amp; partner links (incl. discount codes)
+              </Link>
+              <p className="text-[10px] text-gray-600 mt-2">
+                Some links on that page are affiliate links; they are marked as such there.
               </p>
             </div>
           </div>

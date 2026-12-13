@@ -12,10 +12,10 @@ export const SITE_NAME = 'Zaynul Abedin Miah';
 export const routes = [
   {
     path: '/',
-    title: 'Zaynul Abedin Miah | AI Dubbing & Cloud-Native Developer',
+    title: 'Zaynul Abedin Miah | CS Student Building AI Agents & Cloud-Native Tools',
     description:
-      "Explore Zaynul Abedin Miah's AI and cloud-native work, including responsible multilingual video localization with ElevenLabs Dubbing v2.",
-    lastmod: '2026-06-04',
+      'Portfolio of Zaynul Abedin Miah, a BRAC University CS student building AI agents, Kubernetes tooling, and cloud-native projects.',
+    lastmod: '2026-12-13',
     jsonLd: {
       '@context': 'https://schema.org',
       '@type': 'ProfilePage',
@@ -25,9 +25,9 @@ export const routes = [
         alternateName: 'azaynul10',
         url: `${BASE_URL}/`,
         image: `${BASE_URL}/images/Zaynul.jpg`,
-        jobTitle: 'AI Dubbing & Cloud-Native Developer',
+        jobTitle: 'Computer Science Student',
         description:
-          "Explore Zaynul Abedin Miah's AI and cloud-native work, including responsible multilingual video localization with ElevenLabs Dubbing v2.",
+          'Portfolio of Zaynul Abedin Miah, a BRAC University CS student building AI agents, Kubernetes tooling, and cloud-native projects.',
         alumniOf: {
           '@type': 'CollegeOrUniversity',
           name: 'BRAC University',
@@ -47,9 +47,9 @@ export const routes = [
           'OpenAI Structured Outputs',
           'PyTorch',
           'Site Reliability Engineering',
-          'ElevenLabs Ambassador',
-          'AI Dubbing',
-          'Video Localization',
+          'OpenTelemetry',
+          'Django',
+          'Flask',
         ],
       },
     },
@@ -150,14 +150,14 @@ export const routes = [
     path: '/community/bangladesh-ai-cloud-native-developer-community',
     title: 'Bangladesh AI & Cloud Native Developer Community | Zaynul Abedin Miah',
     description:
-      'Co-organizing and leading 87K+ tech community members across AI, ML, Cloud Native, AWS, Azure, and CNCF chapters in Bangladesh.',
+      'Co-organizing and leading AI, ML, Cloud Native, Grafana, AWS, Azure, and CNCF communities across Bangladesh.',
     lastmod: '2026-06-04',
     jsonLd: {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: 'Bangladesh AI & Cloud Native Developer Community',
       description:
-        'Co-organizing and leading 87K+ tech community members across AI, ML, Cloud Native, AWS, Azure, and CNCF chapters in Bangladesh.',
+        'Co-organizing and leading AI, ML, Cloud Native, Grafana, AWS, Azure, and CNCF communities across Bangladesh.',
       author: { '@type': 'Person', name: 'Zaynul Abedin Miah' },
     },
   },
@@ -173,6 +173,21 @@ export const routes = [
       name: 'Talks & Workshops: Cloud Native, AI & Notion',
       description:
         'Talks and presenter-led demos with session photos, teaching materials and reusable student resources.',
+      author: { '@type': 'Person', name: 'Zaynul Abedin Miah' },
+    },
+  },
+  {
+    path: '/resources',
+    title: 'Resources & Partner Links | Zaynul Abedin Miah',
+    description:
+      'Tools and learning resources Zaynul Abedin Miah recommends for students and community work, with affiliate disclosure.',
+    lastmod: '2026-12-13',
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: 'Resources & Partner Links',
+      description:
+        'Recommended tools and partner links with affiliate disclosure.',
       author: { '@type': 'Person', name: 'Zaynul Abedin Miah' },
     },
   },

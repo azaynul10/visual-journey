@@ -8,8 +8,8 @@ export default function RecognitionSection() {
       link: 'https://pytorch.org/blog/pytorch-ambassador-community-highlights-november-2026/',
     },
     {
-      title: 'Google Developer Experts — AI Community Highlights',
-      description: 'Projects and AI Paper Reading Club Bangladesh sessions featured in the monthly AI Community activity highlights published on the Google Developer Experts blog.',
+      title: 'Google Developer Experts — AI Community Highlights (5×)',
+      description: 'AI Community Network work — projects and AI Paper Reading Club Bangladesh sessions — featured five times in the monthly AI Community activity highlights on the Google Developer Experts blog.',
       link: 'https://medium.com/google-developer-experts/jun-2025-ai-community-activity-highlights-and-achievements-19298eab8b4d',
     },
     {

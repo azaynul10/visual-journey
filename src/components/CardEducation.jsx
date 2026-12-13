@@ -16,7 +16,7 @@ export default function CardEducation() {
       <h3 className="text-xl font-bold mb-2">BRAC University | B.Sc in Computer Science</h3>
       <p className="text-sm text-gray-400 mb-4">May 2022 – Present, Dhaka, Bangladesh</p>
       <p className="text-sm text-gray-300">
-        <strong className="text-white">Relevant Coursework:</strong> Numerical Methods, Deep Learning, Cloud Computing, Algorithms.
+        <strong className="text-white">Relevant Coursework:</strong> Computer Architecture (RISC-V), Database Systems, Computer Networks, Artificial Intelligence, Numerical Methods, Deep Learning, Cloud Computing, Algorithms.
       </p>
     </a>
   );

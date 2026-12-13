@@ -9,8 +9,8 @@ const BASE_URL = 'https://zaynulabedinmiah.com';
  * at runtime for users navigating between pages.
  */
 export default function SEOHead({
-  title = 'Zaynul Abedin Miah | Agentic AI & Cloud Native Platform Engineer',
-  description = 'BRAC University CS student building agentic AI infrastructure, Kubernetes SRE agents, MLflow-observed AI workflows, and large-scale developer communities across Bangladesh.',
+  title = 'Zaynul Abedin Miah | CS Student Building AI Agents & Cloud-Native Tools',
+  description = 'Portfolio of Zaynul Abedin Miah, a BRAC University CS student building AI agents, Kubernetes tooling, and cloud-native projects.',
   canonicalPath = '/',
   ogImage = '/images/og-image.png',
   noindex = false,

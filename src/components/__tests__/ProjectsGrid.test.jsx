@@ -15,21 +15,25 @@ describe('ProjectsGrid', () => {
     ).toBeInTheDocument();
   });
 
-  it('renders all 5 project cards while preserving the existing projects', () => {
+  it('renders the 3 featured project cards', () => {
     renderWithRouter(<ProjectsGrid />);
-    expect(screen.getAllByRole('heading', { level: 3 })).toHaveLength(5);
-    expect(screen.getByText('SplitShare — Backend and Observability Engineering')).toBeInTheDocument();
+    expect(screen.getAllByRole('heading', { level: 3 })).toHaveLength(3);
     expect(screen.getByText('Kube-AutoFix: Autonomous K8s Debugging Agent')).toBeInTheDocument();
-    expect(screen.getByText('Transnational AQMS via IoT')).toBeInTheDocument();
+    expect(screen.getByText('SplitShare — Backend and Observability Engineering')).toBeInTheDocument();
     expect(screen.getByText('Multimodal Fall Detection')).toBeInTheDocument();
-    expect(screen.getByText('IAN: Intelligent Accessibility Navigator')).toBeInTheDocument();
+  });
+
+  it('features Kube-AutoFix first', () => {
+    renderWithRouter(<ProjectsGrid />);
+    expect(screen.getAllByRole('heading', { level: 3 })[0]).toHaveTextContent(
+      'Kube-AutoFix: Autonomous K8s Debugging Agent'
+    );
   });
 
   it('features SplitShare once as an academic project with one case-study link', () => {
     renderWithRouter(<ProjectsGrid />);
     const title = 'SplitShare — Backend and Observability Engineering';
     expect(screen.getAllByRole('heading', { name: title, level: 3 })).toHaveLength(1);
-    expect(screen.getAllByRole('heading', { level: 3 })[0]).toHaveTextContent(title);
     expect(screen.getByText('Academic project with independent reliability extensions')).toBeInTheDocument();
 
     const caseStudyLinks = screen.getAllByRole('link', { name: `Read more about ${title}` });
@@ -41,33 +45,40 @@ describe('ProjectsGrid', () => {
     expect(repositoryLinks[0]).toHaveAttribute('href', 'https://github.com/azaynul10/split-share');
   });
 
-  it('renders tech stack info for each project', () => {
+  it('renders tech stack info for each featured project', () => {
     renderWithRouter(<ProjectsGrid />);
-    expect(screen.getByText('Python, Django, Flask, MariaDB/MySQL, OpenTelemetry')).toBeInTheDocument();
     expect(screen.getByText('OpenAI Codex, Kubernetes, Databricks, MLflow')).toBeInTheDocument();
-    expect(screen.getByText('Google ADK, PyTorch, C++')).toBeInTheDocument();
+    expect(screen.getByText('Python, Django, Flask, MariaDB/MySQL, OpenTelemetry')).toBeInTheDocument();
     expect(screen.getByText('PyTorch, Computer Vision')).toBeInTheDocument();
-    expect(screen.getByText('Gemini 2.5 Vision, Cloud Run, TTS')).toBeInTheDocument();
   });
 
   it('renders "Read More" links only for projects with internalPath', () => {
     renderWithRouter(<ProjectsGrid />);
     const readMoreLinks = screen.getAllByText('Read More');
-    // Kube-AutoFix, Transnational AQMS, and IAN have internalPath
-    expect(readMoreLinks).toHaveLength(4);
+    // Kube-AutoFix and SplitShare have internalPath
+    expect(readMoreLinks).toHaveLength(2);
   });
 
-  it('renders GitHub links for all projects', () => {
+  it('renders GitHub links for all featured projects', () => {
     renderWithRouter(<ProjectsGrid />);
     const githubLinks = screen.getAllByText('GitHub');
-    expect(githubLinks).toHaveLength(5);
+    expect(githubLinks).toHaveLength(3);
   });
 
-  it('renders Demo button only for projects with a demo link', () => {
+  it('links to the remaining project pages in a compact row', () => {
     renderWithRouter(<ProjectsGrid />);
-    // Only Transnational AQMS has a demo
-    const demoLinks = screen.getAllByText('Demo');
-    expect(demoLinks).toHaveLength(1);
+    expect(screen.getByRole('link', { name: 'Transnational AQMS via IoT' })).toHaveAttribute(
+      'href', '/projects/transnational-air-quality-ai-agent'
+    );
+    expect(screen.getByRole('link', { name: 'IAN: Intelligent Accessibility Navigator' })).toHaveAttribute(
+      'href', '/projects/intelligent-accessibility-navigator'
+    );
+    expect(screen.getByRole('link', { name: 'MLflow Agent Observability on Databricks' })).toHaveAttribute(
+      'href', '/projects/mlflow-agent-observability-databricks'
+    );
+    expect(screen.getByRole('link', { name: /All repositories/ })).toHaveAttribute(
+      'href', 'https://github.com/azaynul10?tab=repositories'
+    );
   });
 
   it('sets correct external link attributes on GitHub links', () => {
@@ -83,9 +94,6 @@ describe('ProjectsGrid', () => {
     renderWithRouter(<ProjectsGrid />);
     expect(
       screen.getByLabelText('Read more about Kube-AutoFix: Autonomous K8s Debugging Agent')
-    ).toBeInTheDocument();
-    expect(
-      screen.getByLabelText('Read more about IAN: Intelligent Accessibility Navigator')
     ).toBeInTheDocument();
   });
 

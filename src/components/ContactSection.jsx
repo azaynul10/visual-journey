@@ -9,7 +9,7 @@ export default function ContactSection() {
       <div className="glass-card p-8 md:p-12 relative overflow-hidden group">
         <h2 className="text-3xl font-bold mb-4 relative z-10">Let's Build the Future</h2>
         <p className="text-gray-400 mb-8 relative z-10">
-          Currently exploring staff-level roles and ambitious collaborations in the Cloud Native and Agentic AI space.
+          Open to 2027 New Grad roles, internships, DevRel, and AI/Cloud-Native collaborations.
         </p>
 
         {state.succeeded ? (

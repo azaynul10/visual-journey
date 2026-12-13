@@ -16,7 +16,7 @@ describe('SEOHead', () => {
   it('uses default title when none provided', () => {
     render(<SEOHead />);
     expect(document.title).toBe(
-      'Zaynul Abedin Miah | Agentic AI & Cloud Native Platform Engineer'
+      'Zaynul Abedin Miah | CS Student Building AI Agents & Cloud-Native Tools'
     );
   });
 

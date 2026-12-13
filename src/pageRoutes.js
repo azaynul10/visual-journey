@@ -7,5 +7,6 @@ export const pageRoutes = [
   { path: '/projects/intelligent-accessibility-navigator', load: () => import('./pages/IANPage') },
   { path: '/community/bangladesh-ai-cloud-native-developer-community', load: () => import('./pages/CommunityPage') },
   { path: '/speaking/ai-cloud-native-workshops', load: () => import('./pages/SpeakingPage') },
+  { path: '/resources', load: () => import('./pages/ResourcesPage') },
   { path: '/credentials', load: () => import('./pages/CredentialsPage') },
 ];

@@ -5,22 +5,26 @@ import SectionHeading from '../components/SectionHeading';
 import Breadcrumb from '../components/Breadcrumb';
 import BackToPortfolio from '../components/BackToPortfolio';
 import OrganizedEvents from '../components/OrganizedEvents';
+import TestimonialsSection from '../components/TestimonialsSection';
 
-const communityGroups = [
-  { name: "The AI, ML & Agentic Community - Bangladesh", members: "21.4K", url: "https://www.facebook.com/groups/mlaidlnlpbd", platform: "facebook" },
-  { name: "ML, AI, Deep Learning & NLP Community - BD", members: "15.5K", url: "https://www.facebook.com/groups/bdaiml", platform: "facebook" },
-  { name: "BRAC University CSE & CS Student Community", members: "22.4K", url: "https://www.facebook.com/groups/bracucsestudentcommunity", platform: "facebook" },
-  { name: "BRACU Hackathon, Project & Higher Study Society", members: "19.0K", url: "https://www.facebook.com/groups/bracuhphss", platform: "facebook" },
-  { name: "Quantum Computing BD Research Community", members: "2.9K", url: "https://www.facebook.com/groups/quantumbd", platform: "facebook" },
-  { name: "Cloud Native Community Group Dhaka", members: "1.1K", url: "https://www.facebook.com/groups/cloudnativebd", platform: "facebook" },
-  { name: "GCP User Group Bangladesh", members: "1.0K", url: "https://www.facebook.com/groups/gcpusergroupbd", platform: "facebook" },
-  { name: "AWS SBG at BRAC University", members: "1,439", url: "https://www.meetup.com/aws-cloud-club-brac-university/", platform: "meetup" },
-  { name: "Cloud Native Dhaka", members: "CNCF", url: "https://ocgroups.dev/cncf/group/ybjqphv", platform: "cncf" },
-  { name: "Cloud Native Chattogram", members: "CNCF", url: "https://ocgroups.dev/cncf/group/zjrcuw4", platform: "cncf" },
-  { name: "Cloud Native Bangladesh", members: "CNCF", url: "https://ocgroups.dev/cncf/group/w9fz6fg", platform: "cncf" },
-  { name: "Azure Tech Group Bangladesh", members: "2.6K", url: "https://www.facebook.com/groups/1770787936632620", platform: "facebook" },
-  { name: "Fabric User Community BD", members: "38", url: "https://www.facebook.com/groups/816320010678987", platform: "facebook" },
-  { name: "Grafana and Friends Dhaka", members: "New", url: "https://www.meetup.com/grafana-friends-dhaka/", platform: "meetup" },
+const officialChapters = [
+  { name: "Cloud Native Dhaka", role: "Co-Organizer", url: "https://ocgroups.dev/cncf/group/ybjqphv", platform: "cncf" },
+  { name: "Cloud Native Chattogram", role: "Organizer — KCD Chattogram", url: "https://ocgroups.dev/cncf/group/zjrcuw4", platform: "cncf" },
+  { name: "Cloud Native Bangladesh", role: "Co-Organizer", url: "https://ocgroups.dev/cncf/group/w9fz6fg", platform: "cncf" },
+  { name: "AWS SBG at BRAC University", members: "1.4K", role: "Outgoing Group Leader", url: "https://www.meetup.com/aws-cloud-club-brac-university/", platform: "meetup" },
+  { name: "Azure Tech Group Bangladesh", members: "2.6K", role: "Co-Organizer", url: "https://www.facebook.com/groups/1770787936632620", platform: "facebook" },
+  { name: "Grafana and Friends Dhaka", role: "Founding Organizer", url: "https://www.meetup.com/grafana-friends-dhaka/", platform: "meetup" },
+  { name: "GCP User Group Bangladesh", members: "1.0K", role: "Co-Organizer", url: "https://www.facebook.com/groups/gcpusergroupbd", platform: "facebook" },
+  { name: "Fabric User Community BD", role: "Member", url: "https://www.facebook.com/groups/816320010678987", platform: "facebook" },
+];
+
+const studentCommunities = [
+  { name: "The AI, ML & Agentic Community - Bangladesh", members: "21.4K", role: "Admin", url: "https://www.facebook.com/groups/mlaidlnlpbd", platform: "facebook" },
+  { name: "BRAC University CSE & CS Student Community", members: "22.4K", role: "Moderator", url: "https://www.facebook.com/groups/bracucsestudentcommunity", platform: "facebook" },
+  { name: "BRACU Hackathon, Project & Higher Study Society", members: "19.0K", role: "Admin", url: "https://www.facebook.com/groups/bracuhphss", platform: "facebook" },
+  { name: "ML, AI, Deep Learning & NLP Community - BD", members: "15.5K", role: "Admin", url: "https://www.facebook.com/groups/bdaiml", platform: "facebook" },
+  { name: "Quantum Computing BD Research Community", members: "2.9K", role: "Admin", url: "https://www.facebook.com/groups/quantumbd", platform: "facebook" },
+  { name: "Cloud Native Community Group Dhaka", members: "1.1K", role: "Co-Organizer", url: "https://www.facebook.com/groups/cloudnativebd", platform: "facebook" },
 ];
 
 const platformIconMap = { facebook: 'facebook', meetup: 'meetup', cncf: 'dharmachakra', linkedin: 'linkedin' };
@@ -64,17 +68,23 @@ export default function CommunityPage() {
           </a>
         </div>
 
-        {/* Stats */}
+        {/* Concrete impact */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12 motion-safe:animate-fade-in-up">
           {[
-            { value: '87K+', label: 'Aggregated Community Reach' },
-            { value: '14+', label: 'Community Chapters' },
-            { value: '3', label: 'Cloud Platforms (AWS, Azure, GCP)' },
-            { value: 'CNCF', label: 'Ambassador Status' },
+            { value: 'Only BD', label: 'AAIF Ambassador — 138 of 1,000+ applicants, 41 countries' },
+            { value: '24+', label: 'Merged Kubernetes Bengali localization PRs' },
+            { value: '5×', label: 'GDE AI Community Highlights + New Age press + PyTorch blog' },
+            { value: '1st', label: 'Grafana and Friends chapter in Bangladesh' },
           ].map((s, i) => (
-            <div key={i} className="glass-card p-5 text-center">
-              <div className="text-2xl font-bold text-white mb-1">{s.value}</div>
-              <p className="text-xs text-gray-400">{s.label}</p>
+            <div key={i} className="antigravity-card group" style={{ '--accent': '#00e5ff', '--glow': 'rgba(0, 229, 255, 0.15)', '--delay': `${i * 120}ms` }}>
+              <div className="holographic-shimmer" />
+              <div className="glow-border" />
+              <div className="relative z-10 p-5 text-center">
+                <div className="holographic-number">
+                  <span className="number-value text-2xl font-bold">{s.value}</span>
+                </div>
+                <p className="text-xs text-gray-400 mt-1">{s.label}</p>
+              </div>
             </div>
           ))}
         </div>
@@ -121,25 +131,50 @@ export default function CommunityPage() {
 
         <OrganizedEvents />
 
-        {/* Community Groups */}
+        {/* Community Groups — grouped by tier */}
         <section className="mb-12 motion-safe:animate-fade-in-up" style={{ animationDelay: '200ms' }}>
           <SectionHeading bar="bg-[#00e5ff]">Community Chapters &amp; Groups</SectionHeading>
-          <div className="glass-card p-6">
+
+          <h3 className="text-sm font-bold uppercase tracking-wider text-gray-400 mb-4">
+            Official Chapters &amp; Foundations
+          </h3>
+          <div className="glass-card p-6 mb-8">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              {communityGroups.map((g, i) => (
+              {officialChapters.map((g, i) => (
                 <a key={i} href={g.url} target="_blank" rel="noopener noreferrer"
                   className="flex items-center gap-3 p-3 rounded-lg hover:bg-white/5 transition-colors group min-h-[44px] motion-reduce:transition-none"
-                  aria-label={`${g.name} — ${g.members} members`}>
+                  aria-label={`${g.name} — ${g.role}${g.members ? `, ${g.members} members` : ''}`}>
                   <Icon name={platformIconMap[g.platform] || 'users'} className="text-gray-400 group-hover:text-white transition-colors motion-reduce:transition-none" />
                   <div className="min-w-0 flex-1">
-                    <p className="text-sm text-white truncate">{g.name}</p>
-                    <p className="text-xs text-gray-400">{g.members} members</p>
+                    <p className="text-sm text-white">{g.name}</p>
+                    <p className="text-xs text-cyan-400/80">{g.role}{g.members ? ` · ${g.members} members` : ''}</p>
+                  </div>
+                </a>
+              ))}
+            </div>
+          </div>
+
+          <h3 className="text-sm font-bold uppercase tracking-wider text-gray-400 mb-4">
+            AI, ML &amp; Student Communities I Admin / Moderate
+          </h3>
+          <div className="glass-card p-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              {studentCommunities.map((g, i) => (
+                <a key={i} href={g.url} target="_blank" rel="noopener noreferrer"
+                  className="flex items-center gap-3 p-3 rounded-lg hover:bg-white/5 transition-colors group min-h-[44px] motion-reduce:transition-none"
+                  aria-label={`${g.name} — ${g.role}${g.members ? `, ${g.members} members` : ''}`}>
+                  <Icon name={platformIconMap[g.platform] || 'users'} className="text-gray-400 group-hover:text-white transition-colors motion-reduce:transition-none" />
+                  <div className="min-w-0 flex-1">
+                    <p className="text-sm text-white">{g.name}</p>
+                    <p className="text-xs text-cyan-400/80">{g.role}{g.members ? ` · ${g.members} members` : ''}</p>
                   </div>
                 </a>
               ))}
             </div>
           </div>
         </section>
+
+        <TestimonialsSection max={7} />
 
         <BackToPortfolio />
       </div>

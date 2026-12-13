@@ -6,7 +6,6 @@ import AmbassadorshipsSection from '../components/AmbassadorshipsSection';
 import CommunityNetwork from '../components/CommunityNetwork';
 import TestimonialsSection from '../components/TestimonialsSection';
 import ProjectsGrid from '../components/ProjectsGrid';
-import ElevenLabsDubbingSection from '../components/ElevenLabsDubbingSection';
 import ContactSection from '../components/ContactSection';
 import CredentialsSection from '../components/CredentialsSection';
 import RecognitionSection from '../components/RecognitionSection';
@@ -16,8 +15,8 @@ export default function HomePage() {
   return (
     <>
       <SEOHead
-        title="Zaynul Abedin Miah | AI Dubbing & Cloud-Native Developer"
-        description="Explore Zaynul Abedin Miah's AI and cloud-native work, including responsible multilingual video localization with ElevenLabs Dubbing v2."
+        title="Zaynul Abedin Miah | CS Student Building AI Agents & Cloud-Native Tools"
+        description="Portfolio of Zaynul Abedin Miah, a BRAC University CS student building AI agents, Kubernetes tooling, and cloud-native projects."
       />
       <div className="max-w-7xl mx-auto px-6 py-16 md:py-24">
         {/* Header Section */}
@@ -51,6 +50,9 @@ export default function HomePage() {
           </div>
         </header>
 
+        {/* Featured Engineering with internal links */}
+        <ProjectsGrid />
+
         {/* Bento Box Layout */}
         <BentoGrid />
 
@@ -59,21 +61,15 @@ export default function HomePage() {
 
         {/* Community Network */}
         <CommunityNetwork />
-        
+
         {/* Industry Recognition & Testimonials */}
         <TestimonialsSection />
 
         {/* Recognition & Community Impact */}
         <RecognitionSection />
-        
-        {/* Featured Projects with internal links */}
-        <ProjectsGrid />
-        
+
         {/* Selected Credentials */}
         <CredentialsSection />
-        
-        {/* ElevenLabs Dubbing v2 Campaign */}
-        <ElevenLabsDubbingSection />
 
         <ContactSection />
       </div>
