@@ -11,9 +11,9 @@ const events = [
     venue: 'Best Western Plus Maple Leaf, Dhaka',
     role: 'Lead on-site organizer · event operations',
     image: '/images/community/reinvent-watch-build-dhaka-2026.webp',
-    width: 1200,
-    height: 900,
-    alt: 'A speaker presenting beside the re:Invent 2026 Watch & Build Party Dhaka banner to a seated audience.',
+    width: 1280,
+    height: 960,
+    alt: 'Zaynul Abedin Miah preparing attendee swag at the registration desk of the re:Invent 2026 Watch & Build Party Dhaka, beside an IBM event banner.',
     description: 'A community watch-and-build session on the AWS re:Invent 2026 launches. Shahriyar Al Mustakim Mitul shared a first-hand overview from Las Vegas, Md Musfikur Rahman Sifar walked through the new features, Khaja Sabik Ahmed ran a live Amazon Bedrock AgentCore demo, and Muhammad Sumon Molla Selim spoke about engaging with the tech community.',
     note: 'With Mitul at AWS re:Invent in Las Vegas, I led the on-site management and event operations, coordinating the programme and the speakers. I did not give a talk.',
     resources: [

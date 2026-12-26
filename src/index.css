@@ -479,3 +479,21 @@
 .animate-fade-in-up {
   animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
+
+/* ── Event Spotlight progress bar (its end triggers the next slide) ── */
+@keyframes spotlight-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.spotlight-progress {
+  transform-origin: left;
+  animation: spotlight-progress 6s linear forwards;
+}
+
+/* No animation means no animationend, so auto-advance is off too. */
+@media (prefers-reduced-motion: reduce) {
+  .spotlight-progress {
+    animation: none;
+  }
+}

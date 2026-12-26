@@ -4,6 +4,7 @@ import BrandBadge from '../components/BrandBadge';
 import SectionHeading from '../components/SectionHeading';
 import Breadcrumb from '../components/Breadcrumb';
 import BackToPortfolio from '../components/BackToPortfolio';
+import EventSpotlight from '../components/EventSpotlight';
 import OrganizedEvents from '../components/OrganizedEvents';
 import TestimonialsSection from '../components/TestimonialsSection';
 
@@ -128,6 +129,8 @@ export default function CommunityPage() {
             })}
           </div>
         </section>
+
+        <EventSpotlight />
 
         <OrganizedEvents />
 
