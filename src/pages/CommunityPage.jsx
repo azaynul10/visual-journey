@@ -73,7 +73,7 @@ export default function CommunityPage() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12 motion-safe:animate-fade-in-up">
           {[
             { value: 'Only BD', label: 'AAIF Ambassador — 138 of 1,000+ applicants, 41 countries' },
-            { value: '24+', label: 'Merged Kubernetes Bengali localization PRs' },
+            { value: '26', label: 'Kubernetes Bengali localization commits, merged through 11 PRs' },
             { value: '5×', label: 'GDE AI Community Highlights + New Age press + PyTorch blog' },
             { value: '1st', label: 'Grafana and Friends chapter in Bangladesh' },
           ].map((s, i) => (

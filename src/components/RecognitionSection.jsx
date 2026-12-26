@@ -30,9 +30,9 @@ export default function RecognitionSection() {
       link: 'https://code4sudan-pytorch-hackathon.devpost.com/',
     },
     {
-      title: 'Kubernetes Bengali Localization — 24+ Merged PRs',
-      description: 'CNCF Ambassador contributing 24+ merged pull requests to Kubernetes Bengali localization.',
-      link: 'https://github.com/search?q=org%3Akubernetes-sigs+author%3Aazaynul10+is%3Amerged&type=pullrequests',
+      title: 'Kubernetes Bengali Localization — 26 Commits, 11 Merged PRs',
+      description: 'CNCF Ambassador with 26 commits merged through 11 pull requests to the Bengali Kubernetes documentation.',
+      link: 'https://github.com/kubernetes/website/pulls?q=is%3Apr+is%3Amerged+author%3Aazaynul10',
       // Image placeholders: add CNCF hoodie/swag and KCD Chattogram photos to /public/images/recognition/
       // e.g. cncf-swag.webp, kcd-chattogram.webp — then set image/imageAlt fields here or on a dedicated card.
     },

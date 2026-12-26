@@ -3,6 +3,43 @@ import SectionHeading from './SectionHeading';
 
 const sessions = [
   {
+    id: 'devin-bot-cowork-dhaka-2026',
+    title: 'Devin Bot Cowork: Hand off an outcome. Check the result.',
+    event: 'Devin Community Dhaka · Supported by Cognition',
+    date: '2026-12-25',
+    displayDate: '25 December 2026',
+    venue: 'North End Coffee Roasters, Tejgaon, Dhaka',
+    role: 'Speaker & host',
+    image: '/images/talks/devin-bot-cowork-dhaka-2026.webp',
+    width: 1080,
+    height: 810,
+    alt: 'Zaynul teaching the Devin Bot Cowork workshop at North End Coffee Roasters in Dhaka while attendees follow the slides on their laptops.',
+    description: 'A phone-first, no-projector workshop on working with autonomous coding agents safely—covering the 4-step Devin loop, Sessions vs. Devin Bots, the 3-hour scoping rule, 3-part prompting (What / How / Result), and a 4-point pre-merge review rubric. In the live 10-step debugging walkthrough on north-end-cup-bill, we showed why green unit tests missed a boundary bug at guest 21, how AGENTS.md drove a 360px mobile layout diff, and why humans always own the final merge.',
+    takeaway: 'Closed with a 10-minute table prompt-writing exercise and announced 15 Cognition-sponsored Devin Max plans ($200/month tier): 10 for active community builders and 5 for the best Project Gallery submissions. Hosted at North End Coffee Roasters.',
+    resources: [
+      ['Teaching slides', 'https://canva.link/kidaid799eyrs6h'],
+      ['Demo repo', 'https://github.com/azaynul10/north-end-cup-bill'],
+    ],
+  },
+  {
+    id: 'figma-ai-demo-night-dhaka-2026',
+    title: 'AI Demo Night',
+    event: 'Friends of Figma Dhaka',
+    date: '2026-12-18',
+    displayDate: '18 December 2026',
+    venue: 'The Cozy Bean, Dhaka',
+    role: 'Speaker',
+    image: '/images/talks/figma-ai-demo-night-dhaka-2026.webp',
+    width: 1080,
+    height: 810,
+    alt: 'Official Friends of Figma Dhaka event card for AI Demo Night, covering Figma AI, plugins, prompting, design systems and prototyping.',
+    description: 'A casual, no-slides community session where builders and designers demonstrated live AI workflows, real prompts, and rapid prototypes attendees could try the next day.',
+    takeaway: 'Spoke as a Cognition Devin Ambassador alongside Mahinoor Rahman, Shahriyar Al Mustakim Mitul, and Mushfikur Rahman Sifar. My role was speaking; Shahriyar Al Mustakim Mitul organized the event through DevChangeMakers and Friends of Figma Dhaka.',
+    resources: [
+      ['Event page', 'https://friends.figma.com/events/details/figma-dhaka-presents-ai-demo-night/'],
+    ],
+  },
+  {
     id: 'torchtpu-dhaka-2026',
     title: 'Making TorchTPU less intimidating',
     event: 'Notion Café Dhaka · TPU Learning Clubs',
@@ -167,7 +204,7 @@ export default function RecentTalks() {
         </div>
       </div>
       <p className="text-gray-400 text-sm leading-relaxed mb-2">
-        Sessions I presented, with the teaching materials and real event photos.
+        Sessions I presented, with teaching materials and event photos where available.
       </p>
       <p id="recent-talks-help" className="text-xs text-gray-400 mb-5">
         Swipe or use the arrows to explore. Keyboard: Left / Right, Home / End.

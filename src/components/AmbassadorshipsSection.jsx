@@ -189,8 +189,8 @@ export default function AmbassadorshipsSection() {
               link: 'https://pytorch.org/blog/pytorch-ambassador-community-highlights-november-2026/',
             },
             {
-              text: '24+ merged pull requests to Kubernetes Bengali localization as a CNCF Ambassador.',
-              link: 'https://github.com/search?q=org%3Akubernetes-sigs+author%3Aazaynul10+is%3Amerged&type=pullrequests',
+              text: '26 commits merged through 11 pull requests to Kubernetes Bengali localization as a CNCF Ambassador.',
+              link: 'https://github.com/kubernetes/website/pulls?q=is%3Apr+is%3Amerged+author%3Aazaynul10',
             },
           ].map((item, i) => (
             <li key={i}>

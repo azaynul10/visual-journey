@@ -6,39 +6,9 @@ const SWIPE_THRESHOLD = 50;
 
 const slides = [
   {
-    id: 'grok-build-stripe',
-    role: 'Organizer',
-    title: 'Stripe × SpaceX — Grok Build Meetup Dhaka',
-    meta: 'Dec 18, 2026 · Meetup · AI Builders',
-    description: 'Organized a hands-on builder meetup where developers coded side by side with Grok Build and swapped AI-agent workflows, alongside a Stripe community session on the payment challenges facing builders in Bangladesh.',
-    tags: ['Event Leadership', 'AI Engineering', 'Grok', 'Stripe'],
-    accent: '#a855f7',
-    image: '/images/community/grok-build-stripe-dhaka-2026.webp',
-    width: 1170,
-    height: 658,
-    alt: 'Speaker presenting on global payments to a full café of developers at the Stripe and SpaceX Grok Build Meetup in Dhaka, Bangladesh.',
-  },
-  {
-    id: 'figma-ai-demo-night',
-    role: 'Speaker · Cognition Devin Ambassador',
-    title: 'Friends of Figma Dhaka — AI Demo Night',
-    meta: 'Dec 18, 2026 · Dhaka',
-    description: "Delivered a live, no-slides technical demo showcasing practical AI engineering workflows, prompts, and agentic prototyping to Dhaka's designers and builders.",
-    tags: ['Public Speaking', 'Live AI Demo', 'Agentic Workflows'],
-    accent: '#0acf83',
-    image: '/images/community/figma-ai-demo-night-dhaka-2026.webp',
-    width: 1080,
-    height: 608,
-    alt: 'Friends of Figma Dhaka event card for AI Demo Night: live demos, Q&A and networking on AI design workflows.',
-    cta: {
-      label: 'View Event Details',
-      url: 'https://friends.figma.com/events/details/figma-dhaka-presents-ai-demo-night/',
-    },
-  },
-  {
     id: 'aws-student-community-day',
-    role: 'Co-Organizer · Alumni Lead',
-    title: 'AWS Student Community Day Dhaka 2026',
+    role: 'Co-organizer · Alumni Lead',
+    title: 'AWS Student Community Day Dhaka',
     meta: 'Dec 19, 2026 · BRAC University · AWS SBG × ROBU',
     description: 'Co-organized alongside AWS Student Builder Group (BRACU) and BRAC University Robotics Club (ROBU). Led cross-club partnerships, speaker curation, stage hosting, interactive technical quizzes, and attendee swag logistics.',
     tags: ['AWS Community', 'Event Operations', 'Partnerships'],
@@ -47,6 +17,19 @@ const slides = [
     width: 1600,
     height: 900,
     alt: 'Zaynul Abedin Miah handing AWS swag to a quiz winner on stage at AWS Student Community Day Dhaka 2026, BRAC University, as the audience applauds.',
+  },
+  {
+    id: 'grok-build-stripe',
+    role: 'Co-organizer',
+    title: 'Stripe × SpaceX — Grok Build Meetup',
+    meta: 'Dec 18, 2026 · Meetup · AI Builders',
+    description: 'Co-organized a hands-on builder meetup where developers coded side by side with Grok Build and swapped AI-agent workflows, alongside a Stripe community session on the payment challenges facing builders in Bangladesh.',
+    tags: ['Event Leadership', 'AI Engineering', 'Grok', 'Stripe'],
+    accent: '#a855f7',
+    image: '/images/community/grok-build-stripe-dhaka-2026.webp',
+    width: 1170,
+    height: 658,
+    alt: 'Speaker presenting on global payments to a full café of developers at the Stripe and SpaceX Grok Build Meetup in Dhaka, Bangladesh.',
   },
 ];
 
@@ -179,23 +162,13 @@ export default function EventSpotlight() {
                   {slide.tags.map((tag) => (
                     <span key={tag} className="px-2.5 py-1 rounded-md text-xs text-gray-300 bg-white/5 border border-white/10">{tag}</span>
                   ))}
-                  {slide.cta && (
-                    <a
-                      href={slide.cta.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center min-h-[44px] px-4 rounded-lg text-xs font-bold border border-white/15 text-white hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 sm:ml-auto"
-                    >
-                      {slide.cta.label} <span aria-hidden="true" className="ml-1">↗</span>
-                    </a>
-                  )}
                 </div>
               </div>
             </article>
           ))}
         </div>
 
-        <div role="tablist" aria-label="Choose an event" className="grid sm:grid-cols-3 border-t border-white/10">
+        <div role="tablist" aria-label="Choose an event" className="grid sm:grid-cols-2 border-t border-white/10">
           {slides.map((slide, i) => (
             <button
               key={slide.id}
@@ -207,7 +180,7 @@ export default function EventSpotlight() {
               aria-selected={i === active}
               tabIndex={i === active ? 0 : -1}
               onClick={() => goTo(i)}
-              className={`relative min-h-[52px] px-4 py-3 text-left text-xs font-medium leading-snug transition-colors motion-reduce:transition-none focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-cyan-300 ${
+              className={`relative min-h-[52px] px-4 py-3 text-center text-xs font-medium leading-snug transition-colors motion-reduce:transition-none focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-cyan-300 ${
                 i === active ? 'text-white bg-white/5' : 'text-gray-400 hover:text-white hover:bg-white/5'
               }`}
             >

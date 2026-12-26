@@ -13,30 +13,31 @@ const swipe = (from, to) => {
 describe('EventSpotlight', () => {
   beforeEach(() => render(<EventSpotlight />));
 
-  it('shows all three events as tabs with the first selected', () => {
-    expect(screen.getAllByRole('tab')).toHaveLength(3);
+  it('shows the two organized events newest first', () => {
+    expect(screen.getAllByRole('tab')).toHaveLength(2);
+    expect(screen.getAllByRole('tab')[0]).toHaveTextContent('AWS Student Community Day Dhaka');
     expect(selected()).toBe(0);
   });
 
   it('advances when the progress bar completes and wraps around', () => {
-    [1, 2, 0].forEach((expected) => {
+    [1, 0].forEach((expected) => {
       fireEvent.animationEnd(progress());
       expect(selected()).toBe(expected);
     });
   });
 
   it('jumps to a clicked tab and restarts the timer, even on the current tab', () => {
-    fireEvent.click(screen.getAllByRole('tab')[2]);
-    expect(selected()).toBe(2);
+    fireEvent.click(screen.getAllByRole('tab')[1]);
+    expect(selected()).toBe(1);
     const before = progress();
-    fireEvent.click(screen.getAllByRole('tab')[2]);
+    fireEvent.click(screen.getAllByRole('tab')[1]);
     expect(progress()).not.toBe(before);
   });
 
   it('supports arrow keys and prev/next buttons', () => {
     fireEvent.keyDown(screen.getAllByRole('tab')[0], { key: 'ArrowLeft' });
-    expect(selected()).toBe(2);
-    expect(document.activeElement).toBe(screen.getAllByRole('tab')[2]);
+    expect(selected()).toBe(1);
+    expect(document.activeElement).toBe(screen.getAllByRole('tab')[1]);
     fireEvent.click(screen.getByRole('button', { name: 'Next event' }));
     expect(selected()).toBe(0);
   });
@@ -55,11 +56,5 @@ describe('EventSpotlight', () => {
     expect(progress().style.animationPlayState).toBe('paused');
     fireEvent.click(screen.getByRole('button', { name: 'Resume slideshow' }));
     expect(progress().style.animationPlayState).toBe('running');
-  });
-
-  it('opens the Figma event safely in a new tab', () => {
-    const link = document.querySelector('a[href*="friends.figma.com"]');
-    expect(link).toHaveAttribute('target', '_blank');
-    expect(link).toHaveAttribute('rel', 'noopener noreferrer');
   });
 });

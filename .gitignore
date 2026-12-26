@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local event materials (slides, scripts, demo repo)
+Devin-Dhaka-Kit/
